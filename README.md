@@ -42,4 +42,7 @@ Once the user feels comfortable with the vocabulary, they can take a quiz to tes
 The application requires a Gemini API key, which can be obtained at:
 https://aistudio.google.com/apikey
 
+## Video Demonstration
+
+[Watch the Wordology demonstration on YouTube](https://youtu.be/RnzxqydS0Cg)
 
