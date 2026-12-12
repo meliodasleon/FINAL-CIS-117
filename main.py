@@ -5,6 +5,8 @@
 from tkinter import *
 from tkinter import messagebox, simpledialog
 from tkinter.scrolledtext import ScrolledText
+import ttkbootstrap as ttk
+from ttkbootstrap import Button, Label, Entry
 from gemini_api import generate_vocabulary, generate_quiz
 from database import create_database, save_lesson, save_score, get_results
 
@@ -22,15 +24,27 @@ class Window:
         self.language = ""
         self.topic = ""
         
-        self.window = Tk()
+        self.window = ttk.Window(themename="flatly")
+        self.window.configure(background="#F5F0E6")
+        style = ttk.Style()
+        style.configure("TLabel", background="#F5F0E6")
+        style.configure("TFrame", background="#F5F0E6")
         self.window.title("Vocabulary Quest")
         self.window.geometry("750x650")
         
         Label(
-            self.window,
-            text="Vocabulary Quest",
-            font=("Arial", 24, "bold")
-        ).pack(pady=15)
+        self.window,
+        text="Wordology",
+        font=("Georgia", 36, "bold"),
+        foreground="#40362B"
+        ).pack(pady=(20, 0))
+
+        Label(
+        self.window,
+        text="A world of words awaits.",
+        font=("Georgia", 13, "italic"),
+        foreground="#756653"
+        ).pack(pady=(0, 25))
         
         Label(self.window, text="Gemini API Key:").pack()
         
@@ -47,30 +61,45 @@ class Window:
         self.topic_entry = Entry(self.window, width=30)
         self.topic_entry.pack()
         
+        button_frame = ttk.Frame(self.window)
+        button_frame.pack(pady=15)
+
         Button(
-            self.window,
+            button_frame,
             text="Generate Vocabulary",
-            command=self.handle_click
-        ).pack(pady=10)
-        
+            command=self.handle_click,
+            bootstyle="success",
+            width=20
+            ).pack(side=LEFT, padx=5)
+
         Button(
-                    self.window,
-                    text="Take Quiz",
-                    command=self.take_quiz
-                ).pack()
-        
+            button_frame,
+            text="Take Quiz",
+            command=self.take_quiz,
+            bootstyle="primary",
+            width=15
+        ).pack(side=LEFT, padx=5)
+
         Button(
-                    self.window,
-                    text="View History",
-                    command=self.view_history
-                ).pack(pady=10)
+            button_frame,
+            text="View History",
+            command=self.view_history,
+            bootstyle="secondary",
+            width=15
+        ).pack(side=LEFT, padx=5)
         
         self.output = ScrolledText(
-            self.window,
-            width =75,
-            height =18,
-            wrap=WORD
-        )
+        self.window,
+        width=75,
+        height=18,
+        wrap=WORD,
+        background="#FFF8E7",
+        foreground="#40362B",
+        insertbackground="#40362B",
+        font=("Arial", 13),
+        padx=15,
+        pady=15
+)
         
         self.output.pack(fill=BOTH, expand=True, padx=10, pady=10)
         
