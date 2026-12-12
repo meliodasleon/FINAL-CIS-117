@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+.DS_Store
 
 # C extensions
 *.so
@@ -222,4 +223,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-.DS_Store
+
