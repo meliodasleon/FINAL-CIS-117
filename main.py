@@ -1,6 +1,6 @@
 # Leonard Lemes Ferreira
 # CIS 117 - Final Project
-# Vocabulary Quest
+# Wordology: A Vocabulary Learning Application
 
 from tkinter import *
 from tkinter import messagebox, simpledialog
