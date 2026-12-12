@@ -1,4 +1,4 @@
-# Leonard Lemes Ferreira
+# Leonard Ferreira
 # CIS 117 - Final Project
 # Wordology: A Vocabulary Learning Application
 

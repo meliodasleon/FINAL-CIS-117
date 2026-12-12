@@ -1,4 +1,4 @@
-# Leonard Lemes Ferreira
+# Leonard Ferreira
 # CIS 117 - Final Project
 # This file communicates with the Gemini API.
 
