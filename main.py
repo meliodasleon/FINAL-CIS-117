@@ -29,7 +29,7 @@ class Window:
         style = ttk.Style()
         style.configure("TLabel", background="#F5F0E6")
         style.configure("TFrame", background="#F5F0E6")
-        self.window.title("Vocabulary Quest")
+        self.window.title("Wordology")
         self.window.geometry("750x650")
         
         Label(
